@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+body {
+  max-width: 100%;
+  max-height: 100%;
+}
+html {
+  font-size: 62.5%;
+}
+section {
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+  flex-shrink: 1;
+}
+h1 {
+  font-size: 5rem;
+}
+h2 {
+  font-size: 2.5rem;
+}
+p {
+  font-size: 1.6rem;
+}
+h3 {
+  font-size: 2rem;
+  font-weight: 400;
+}
+.container {
+  max-width: 119rem;
+  margin: 0 auto;
+}
+a {
+  font-size: 1.6rem;
+  text-decoration: none;
+}
+.hero-sec-btn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: flex-start;
+  align-self: flex-start;
+  color: white;
+  background-color: #e48826;
+  border-radius: 42px;
+  font-size: 1.6rem;
+  padding: 1.6rem 2.5rem 1.6rem 2.5rem;
+  font-weight: 400;
+}
+.secondary-btn {
+  display: flex;
+  color: white;
+  justify-content: flex-start;
+  align-self: flex-start;
+  background-color: #e48826;
+  font-size: 1.6rem;
+  padding: 1.6rem 2.5rem 1.6rem 2.5rem;
+  font-weight: 400;
+}

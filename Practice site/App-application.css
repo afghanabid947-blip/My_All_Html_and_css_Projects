@@ -1,0 +1,88 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+*/ body {
+  font-family: "Poppins", sans-serif;
+  color: #343a40;
+  line-height: 1;
+  width: 100%;
+  height: 100%;
+}
+nav {
+  width: 10%;
+  background-color: #343a40;
+  font-size: 20px;
+  height: 100vh;
+  font-size: 30px;
+  font-family: sans-serif;
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+}
+main {
+  background-color: #0b3966;
+  align-items: flex-start;
+  display: flex;
+  height: 10vh;
+  flex-direction: row;
+  flex-grow: 1;
+  align-items: center;
+}
+section {
+}
+main {
+}
+aside {
+}
+.container-nav-nain {
+  display: flex;
+  align-items: flex-start;
+}
+.main-menu {
+  display: flex;
+  padding: 0px 20px;
+  justify-content: space-between;
+  margin: 0px auto;
+}
+button {
+  padding: 10px;
+  background-color: aqua;
+  border: none;
+  font-size: 15px;
+}
+.container-2 {
+  width: 100%;
+}
+.artice {
+  display: flex;
+}
+.artice main {
+  background-color: white;
+  text-align: center;
+}
+.artice section {
+  width: 300px;
+  background-color: aquamarine;
+  height: 90vh;
+}
+.artice aside {
+  width: 300px;
+  background-color: aquamarine;
+  height: 90vh;
+}
+.section-email {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.section-email h1 {
+  background-color: rgb(110, 110, 110);
+  color: white;
+  font-family: sans-serif;
+  padding: 40px 80px;
+}

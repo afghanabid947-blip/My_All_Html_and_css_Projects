@@ -1,0 +1,46 @@
+/*---------------------------------------------------*/
+/*------------------GLOBAL-SETTINGS--------------------*/
+/*---------------------------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 10px (16px × 0.625) */
+}
+
+body {
+  max-width: 100vw;
+  max-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+}
+h1 {
+  color: var(--1-c-3-c-4-c, #1c3c4c);
+  font-family: "Libre Baskerville";
+  font-size: 46px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-transform: capitalize;
+}
+h2 {
+  color: var(--1-c-3-c-4-c, #1c3c4c);
+  font-family: "Libre Baskerville";
+  font-size: 38px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 58px; /* 152.632% */
+  text-transform: capitalize;
+}
+h3 {
+  color: var(--1-c-3-c-4-c, #1c3c4c);
+  text-align: center;
+  font-family: "Libre Baskerville";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}

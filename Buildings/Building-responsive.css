@@ -1,0 +1,18 @@
+/*---------------------------------------------------*/
+/*-----------------MAX-WIDTH:1400PX -----------------*/
+/*---------------------------------------------------*/
+
+@media (max-width: 87.5em) {
+  .header-section {
+    padding-left: 1.6rem;
+    padding-right: 1.6rem;
+  }
+  .hero-content {
+    max-width: 106.8rem;
+  }
+}
+@media (max-width: 75em) {
+  .hero-content {
+    max-width: 100.8rem;
+  }
+}

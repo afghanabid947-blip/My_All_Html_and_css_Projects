@@ -1,0 +1,66 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+*/ body {
+  font-family: "Poppins", sans-serif;
+  color: #c0c0c040;
+  line-height: 1;
+  display: flex;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 200px;
+  font-family: "Poppins", sans-serif;
+}
+.btn {
+  border: 1px solid #49644b;
+  width: 48px;
+  height: 48px;
+  background: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #49644b;
+}
+.btn:hover .btn-icon {
+  stroke: white;
+}
+
+.btn-icon {
+  width: 24px;
+  height: 24px;
+  stroke: #49644b;
+}
+
+.open-link:link,
+.open-link:visited {
+  font-size: 20px;
+  width: 36px;
+  height: 36px;
+  text-decoration: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #454645;
+  border-radius: 50%;
+}
+.open-link:hover,
+.open-link:active,
+.open-link.page-link-current {
+  background-color: #49644b;
+  color: aliceblue;
+}
+.page-link-current {
+  background-color: #49644b;
+  color: aliceblue;
+}
+.dosts {
+  color: #49644b;
+}

@@ -1,0 +1,13 @@
+@media (max-width: 122em) {
+  section {
+    padding-right: 1.6rem;
+    padding-left: 1.6rem;
+  }
+  .navbar {
+    padding-right: 1.6rem;
+    padding-left: 1.6rem;
+  }
+  .hero-sec-img {
+    max-width: 50.5rem;
+  }
+}

@@ -1,0 +1,40 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+*/ body {
+  font-family: "Poppins", sans-serif;
+  color: #343a40;
+  line-height: 1;
+}
+.html-table {
+  width: 800px;
+  margin: 100px auto;
+  font-family: "Poppins", sans-serif;
+  border-collapse: collapse;
+}
+.table-header {
+  background-color: rgb(77, 112, 74);
+  color: aliceblue;
+  text-align: left;
+  font-weight: 400;
+}
+.table-header th {
+  padding: 16px;
+  font-weight: 500;
+}
+.tables-data td {
+  padding: 16px;
+}
+.tables-data th {
+  text-align: left;
+  padding: 16px;
+}
+
+.tables-data:nth-last-child(odd) {
+  background-color: #d8d8d8;
+}
+.tables-data:nth-last-child(even) {
+  background-color: #b9b8b8;
+}

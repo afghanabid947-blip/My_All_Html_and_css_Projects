@@ -1,0 +1,39 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1;
+}
+html {
+  font-size: 62.5%;
+}
+.Hero-section {
+}
+.hero {
+  display: flex;
+  background-color: aqua;
+  max-width: 1300px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.hero-text-box {
+  max-width: 50%;
+}
+.primary-heading {
+  font-size: 5.2rem;
+  font-weight: 700;
+}
+.hero-discription {
+}
+.btn {
+}
+.hero-img-box {
+  max-width: 50%;
+}
+.hero-img {
+  width: 100%;
+}

@@ -1,0 +1,91 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  max-width: 100vw;
+  max-height: 100vh;
+}
+h1 {
+  color: var(--ffffff, #fff);
+  font-family: "Raleway";
+  font-size: 6rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 68px; /* 113.333% */
+  letter-spacing: -1.2px;
+}
+h2 {
+  color: #222;
+  font-family: "Raleway";
+  font-size: 3.6rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 48px; /* 133.333% */
+}
+
+h3 {
+  color: #0f0f0f;
+  font-family: Raleway;
+  font-size: 2.4rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 36px; /* 150% */
+}
+
+p {
+  color: var(--ffffff, #fff);
+  font-family: "Lato" !important;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25px; /* 138.889% */
+  letter-spacing: -0.36px;
+}
+
+.btn {
+  border-radius: 100px;
+  background: var(--fb-9-a-06, #fb9a06);
+  display: flex;
+  padding: 0.8rem 0.8rem 0.8rem 2rem;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  color: var(--ffffff, #fff);
+  font-family: Lato;
+  font-size: 1.6rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 0.8rem 0.8rem 0.8rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svg-btn-icon {
+  padding: 0.9rem;
+  display: flex;
+  width: 4.4rem;
+  height: 4.4rem;
+  padding: 0.9rem;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  background: linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.1) 0%,
+      rgba(0, 0, 0, 0.1) 100%
+    ),
+    #fb9a06;
+}
+.container {
+  max-width: 112.8rem;
+  flex: 1;
+}

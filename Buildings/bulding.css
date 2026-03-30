@@ -1,0 +1,54 @@
+.header-logo-nav-btn {
+  max-width: 137.6rem;
+  flex-shrink: 0;
+  border-radius: 100px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px auto;
+  padding: 2rem 2.4rem 2rem 4.7rem;
+}
+.header-section {
+  padding-top: 2.7rem;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(/Buildings/All-Images/header-background-img.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.header-nav ul li a {
+  color: var(--ffffff, #fff);
+  font-family: Lato;
+  font-size: 1.7rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.17px;
+  text-decoration: none;
+}
+.header-nav ul li {
+  list-style: none;
+}
+.header-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+.hero-content {
+  margin: 0 auto;
+  display: flex;
+  padding-top: 15rem;
+  padding-bottom: 31.6rem;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.hero-paragraph-content {
+  max-width: 60.9rem;
+  padding-top: 2.4rem;
+  padding-bottom: 4rem;
+}
+.hero-heading {
+  max-width: 64.1rem;
+}
